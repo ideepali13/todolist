@@ -1,0 +1,89 @@
+{
+    "tasks": {
+        "tasks": [
+            {
+                "id": "9479f280-e168-4a55-b485-42f24df47941",
+                "description": "Finalize PySide6 App",
+                "status": "Complete",
+                "priority": "High",
+                "due_date": null,
+                "created_at": "2025-12-01T23:45:18.012877",
+                "is_recurring": false,
+                "recurrence_frequency": null,
+                "last_completed_date": null
+            },
+            {
+                "id": "a0a2c7e3-4ea2-47af-819b-f38149a77b35",
+                "description": "Test Habit Check-in",
+                "status": "Complete",
+                "priority": "Medium",
+                "due_date": "2025-12-06",
+                "created_at": "2025-12-01T23:45:18.016591",
+                "is_recurring": false,
+                "recurrence_frequency": null,
+                "last_completed_date": null
+            },
+            {
+                "id": "09cd1da3-bc2b-4bcb-aa70-2c5ea6f7cc54",
+                "description": "complete project",
+                "status": "Pending",
+                "priority": "High",
+                "due_date": "2025-12-02",
+                "created_at": "2025-12-02T00:10:17.229030",
+                "is_recurring": false,
+                "recurrence_frequency": null,
+                "last_completed_date": null
+            },
+            {
+                "id": "207a40d5-9efb-4b5c-9f03-37331307337a",
+                "description": "study",
+                "status": "Pending",
+                "priority": "Low",
+                "due_date": "2025-12-02",
+                "created_at": "2025-12-02T00:10:35.868956",
+                "is_recurring": false,
+                "recurrence_frequency": null,
+                "last_completed_date": null
+            },
+            {
+                "id": "2d8f5a22-82c9-4c9f-879c-96e9a816b188",
+                "description": "sleep",
+                "status": "Pending",
+                "priority": "Medium",
+                "due_date": "2025-12-02",
+                "created_at": "2025-12-02T00:10:50.853113",
+                "is_recurring": false,
+                "recurrence_frequency": null,
+                "last_completed_date": null
+            }
+        ]
+    },
+    "habits": {
+        "habits": [
+            {
+                "id": "7c8c9030-1f9a-4622-83c5-6198be7ae0a7",
+                "description": "Read 30 minutes",
+                "log": [
+                    "2025-12-02"
+                ],
+                "created_at": "2025-12-01"
+            },
+            {
+                "id": "81abbdef-ed88-4734-a172-648e20fd82ea",
+                "description": "Exercise",
+                "log": [
+                    "2025-12-02"
+                ],
+                "created_at": "2025-12-01"
+            },
+            {
+                "id": "c3c0d508-597a-4553-80f3-5f82354176cb",
+                "description": "1 project completion",
+                "log": [
+                    "2025-12-02"
+                ],
+                "created_at": "2025-12-02"
+            }
+        ]
+    }
+}
